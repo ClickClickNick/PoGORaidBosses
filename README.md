@@ -13,7 +13,7 @@ The names of the raid bosses are **color coded by raid tier/type** like such:<br
 <ins>**DARK PURPLE**</ins> = 5 Star Shadow Raids<br>
 
 
-<ins>Widget Info</ins>:
+<ins>**Widget Info**</ins>:<br>
 • Medium Sized Widget<br>
 • Displays Current PoGo Raid Bosses<br>
 • Auto Updates as Raid Bosses Change<br>
