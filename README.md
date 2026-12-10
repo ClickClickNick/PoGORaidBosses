@@ -17,5 +17,10 @@ The names of the raid bosses are **color coded by raid tier/type** like such:<br
 • Medium Sized Widget<br>
 • Displays Current PoGo Raid Bosses<br>
 • Auto Updates as Raid Bosses Change<br>
-• Color Coded Boss Names By Raid Tier/Type
+• Color Coded Names By Raid Tier
+
+## Credits
+* **[Leek Duck](https://leekduck.com)**: Special thanks for providing the ongoing current Pokémon GO raid boss lists.
+
+
 
